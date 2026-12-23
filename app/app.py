@@ -121,3 +121,13 @@ if st.button("Predict Car Price"):
     st.success(
         f"Estimated Car Price: ${predicted_price[0]:,.2f}"
     )
+
+st.divider()
+
+st.markdown(
+    "<center style='color:#64748b;'>"
+    "Used Car Price Prediction AI"
+    "<br>Developed by Eng. Amr Mahmoud"
+    "</center>",
+    unsafe_allow_html=True
+)
